@@ -1,0 +1,20 @@
+Invalid ID rejected: 10@2
+
+ID	Name	Total	Percent	Grade	CGPA
+---------------------------------------------
+101	Siddharth	430	86	A+	9
+103	Rahul	417	83.4	A	8
+
+Class Average Percentage: 84.7
+Highest Percentage: 86
+Lowest Percentage: 83.4
+
+Grade Distribution:
+O  : 0
+A+ : 1
+A  : 1
+B+ : 0
+B  : 0
+C  : 0
+D  : 0
+F  : 0
