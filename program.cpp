@@ -12,6 +12,8 @@ public:
     string grade;
     float cgpa;
 
+
+
     // -------- INPUT --------
     void readFromFile(ifstream &fin) {
         fin >> id;
@@ -164,3 +166,4 @@ int main() {
     cout << "Output written successfully to result.txt" << endl;
     return 0;
 }
+
